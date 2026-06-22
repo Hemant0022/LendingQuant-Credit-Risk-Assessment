@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+lightgbm
+optuna
+shap
+plotly
+seaborn
+streamlit
+joblib
+kaggle
+ipykernel

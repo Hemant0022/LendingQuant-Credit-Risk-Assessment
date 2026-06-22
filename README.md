@@ -1,0 +1,1 @@
+A mid-sized Fintech firm is seeing a spike in non-performing loans (NPLs) because their current rule-based scoring is static. They need a machine learning system that not only predicts the probability of default but also provides interpretable reasons for credit denial to maintain regulatory compliance.
