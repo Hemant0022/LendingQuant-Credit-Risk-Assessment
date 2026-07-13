@@ -4,3 +4,5 @@ Processed_Data/
 master_data_duckdb.ipynb
 Master_Data/master_dataset_final.csv
 Master_Data/master_dataset.csv
+.agents
+.myenv
