@@ -1,0 +1,191 @@
+2026-07-13 03:17:20.334 Uvicorn server started on 127.0.0.1:8501
+2026-07-13 03:27:32.314 Uncaught app execution
+Traceback (most recent call last):
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\runtime\scriptrunner\exec_code.py", line 129, in exec_func_with_error_handling
+    result = func()
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 787, in code_to_exec
+    _mpa_v1(self._main_script_path)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 171, in _mpa_v1
+    page.run()
+    ~~~~~~~~^^
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\navigation\page.py", line 490, in run
+    exec(code, module.__dict__)  # noqa: S102
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\LendingQuant\dashboard\app.py", line 234, in <module>
+    st.page_link(page, label=label, icon="\u2192")
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 698, in wrapped_func
+    result = non_optional_func(*args, **kwargs)
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\elements\widgets\button.py", line 1297, in page_link
+    return self._page_link(
+           ~~~~~~~~~~~~~~~^
+        page=page,
+        ^^^^^^^^^^
+    ...<6 lines>...
+        query_params=query_params,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\elements\widgets\button.py", line 1546, in _page_link
+    page_link_proto.icon = validate_icon_or_emoji(icon)
+                           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\string_util.py", line 78, in validate_icon_or_emoji
+    return validate_emoji(icon)
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\string_util.py", line 87, in validate_emoji
+    raise StreamlitAPIException(
+    ...<2 lines>...
+    )
+streamlit.errors.StreamlitAPIException: The value "\u2192" is not a valid emoji. Shortcodes are not allowed, please use a single character instead.
+2026-07-13 03:27:41.521 Uncaught app execution
+Traceback (most recent call last):
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\runtime\scriptrunner\exec_code.py", line 129, in exec_func_with_error_handling
+    result = func()
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 787, in code_to_exec
+    _mpa_v1(self._main_script_path)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 171, in _mpa_v1
+    page.run()
+    ~~~~~~~~^^
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\navigation\page.py", line 490, in run
+    exec(code, module.__dict__)  # noqa: S102
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\LendingQuant\dashboard\app.py", line 234, in <module>
+    st.page_link(page, label=label, icon="\u2192")
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 698, in wrapped_func
+    result = non_optional_func(*args, **kwargs)
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\elements\widgets\button.py", line 1297, in page_link
+    return self._page_link(
+           ~~~~~~~~~~~~~~~^
+        page=page,
+        ^^^^^^^^^^
+    ...<6 lines>...
+        query_params=query_params,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\elements\widgets\button.py", line 1546, in _page_link
+    page_link_proto.icon = validate_icon_or_emoji(icon)
+                           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\string_util.py", line 78, in validate_icon_or_emoji
+    return validate_emoji(icon)
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\string_util.py", line 87, in validate_emoji
+    raise StreamlitAPIException(
+    ...<2 lines>...
+    )
+streamlit.errors.StreamlitAPIException: The value "\u2192" is not a valid emoji. Shortcodes are not allowed, please use a single character instead.
+2026-07-13 03:29:07.393 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-07-13 03:29:08.301 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+D:\LendingQuant\dashboard\pages\1_Executive_Dashboard.py:105: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df['INCOME_GROUP'] = pd.cut(
+2026-07-13 03:29:08.509 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-07-13 03:29:10.596 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-07-13 03:33:29.951 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-07-13 03:33:31.934 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+D:\LendingQuant\dashboard\pages\1_Executive_Dashboard.py:106: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df['AMT_INCOME_TOTAL'],
+2026-07-13 03:33:32.288 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-07-13 03:33:32.770 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+D:\LendingQuant\.myenv\Lib\site-packages\shap\explainers\_tree.py:632: UserWarning: LightGBM binary classifier with TreeExplainer shap values output has changed to a list of ndarray
+  warnings.warn(
+2026-07-13 03:34:43.009 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-07-13 03:34:55.974 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-07-13 03:34:56.002 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-07-13 03:34:56.527 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-07-13 03:34:56.563 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-07-13 03:34:56.570 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-07-13 03:35:16.609 Uncaught app execution
+Traceback (most recent call last):
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\runtime\scriptrunner\exec_code.py", line 129, in exec_func_with_error_handling
+    result = func()
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 787, in code_to_exec
+    _mpa_v1(self._main_script_path)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 171, in _mpa_v1
+    page.run()
+    ~~~~~~~~^^
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\navigation\page.py", line 490, in run
+    exec(code, module.__dict__)  # noqa: S102
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\LendingQuant\dashboard\app.py", line 234, in <module>
+    st.page_link(page, label=label, icon="\u2192")
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 698, in wrapped_func
+    result = non_optional_func(*args, **kwargs)
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\elements\widgets\button.py", line 1297, in page_link
+    return self._page_link(
+           ~~~~~~~~~~~~~~~^
+        page=page,
+        ^^^^^^^^^^
+    ...<6 lines>...
+        query_params=query_params,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\elements\widgets\button.py", line 1546, in _page_link
+    page_link_proto.icon = validate_icon_or_emoji(icon)
+                           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\string_util.py", line 78, in validate_icon_or_emoji
+    return validate_emoji(icon)
+  File "D:\LendingQuant\.myenv\Lib\site-packages\streamlit\string_util.py", line 87, in validate_emoji
+    raise StreamlitAPIException(
+    ...<2 lines>...
+    )
+streamlit.errors.StreamlitAPIException: The value "\u2192" is not a valid emoji. Shortcodes are not allowed, please use a single character instead.
